@@ -1,0 +1,8 @@
+@import"../component/_contactvariable";
+.color{
+    background:$bg-lightblue;
+    clip-path: polygon(36% 0, 23% 52%, 32% 100%, 0 100%, 0% 50%, 0 0);
+    padding: 90px;
+    width: 90%;
+    margin-left: -15px;
+}
